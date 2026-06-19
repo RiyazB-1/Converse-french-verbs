@@ -1,0 +1,16 @@
+# Xcode user-specific state (never commit)
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Build products
+build/
+DerivedData/
+
+# CocoaPods / SPM (if added later)
+Pods/
+.build/
+
+# macOS
+.DS_Store
+__MACOSX/
